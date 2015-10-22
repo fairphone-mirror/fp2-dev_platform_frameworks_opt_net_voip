@@ -996,7 +996,7 @@ jlong add(JNIEnv *env, jobject thiz, jint mode,
     if (!group) {
         int mode = env->GetIntField(thiz, gMode);
         group = new AudioGroup;
-        if (!group->set(8000, 256) || !group->setMode(mode)) {
+        if (!group->set(8000, 320) || !group->setMode(mode)) {
             jniThrowException(env, "java/lang/IllegalStateException",
                 "cannot initialize audio group");
             goto error;
